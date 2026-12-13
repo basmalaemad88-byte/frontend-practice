@@ -1,0 +1,775 @@
+
+
+.navbar {
+  position: fixed;
+  top: 10px;               /* بدل 0 — عشان تبعد شوية عن الحافة */
+  left: 50%;
+  transform: translateX(-50%);  /* تخليها في النص بالعرض */
+  width: 90%;              /* مش تاخد الصفحة كلها */
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 50px;     /* يخلي الأطراف مستديرة */
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+.navbar h2 {
+  font-size: 1.5em;
+}
+
+.navbar .bold {
+  font-weight: 700;
+}
+.Home { 
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+   }
+
+   .Latest{color: rgb(12, 12, 12);
+    text-decoration: none;}
+    
+   .Authors{color: rgb(0, 0, 0);
+    text-decoration: none;}
+
+   .Community{color: rgb(0, 0, 0);
+    text-decoration: none;}
+
+.menu {
+  display: flex;         /* يخلي العناصر جنب بعض */
+  gap: 30px;             /* مسافة بين كل عنصر والتاني */
+  list-style: none;      /* يشيل النقط اللي قبل العناصر */
+  margin: 0;             /* يشيل المسافات الافتراضية */
+  padding: 0;
+}
+.menu a:hover {
+  color: gray;
+   font-weight: bold; 
+}
+.menu li {
+  color: black;           /* اللون الأساسي */
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;       /* حركة ناعمة عند التمرير */
+}
+
+.menu li:hover {
+  color: orange;          /* لما تمرري الماوس */
+}
+
+.subscribe {
+  background:#f5b700;
+  color: black;
+  padding: 10px 20px;
+  border: 2px solid black;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secound{
+  border: #000 solid;
+  padding: 50px;}
+.icon {
+  display: inline-block;
+  background-color: black;       /* الخلفية السوداء */
+  color: white;                  /* لون النص */
+  font-weight: bold;             /* الخط عريض */
+  padding: 10px 7px;             /* المسافة داخل المستطيل */
+  border-radius: 3px;            /* حواف خفيفة */
+  transform: rotate(-3deg);      /* الميل البسيط زي الصورة */
+  box-shadow: 4px 4px 0 #0a0a0a; /* ظل بسيط (اختياري) */
+ margin: 100px 20px;
+}
+.hero-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  font-size: 80px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-left: 60px; /* عشان يبعد شوية عن الطرف */
+  margin-top: 1px;
+}
+
+.hero-title .black {
+  color: #000;
+}
+
+.hero-title .red {
+  color: #e71d1d; /* أحمر */
+  text-shadow: 2px 2px 0 #000; /* بيخليه بارز شوية */
+}
+
+.hero-title .blue {
+  color: #0056ff; /* أزرق */
+  text-shadow: 2px 2px 0 #000;
+}
+.image {
+ flex: 1;
+  display: flex;
+  justify-content: flex-end; /* دي اللي بتحرك الصورة على اليمين */
+  position: relative;
+  margin-right: 60px; /* عشان تبعد شوية عن حافة الصفحة */
+}
+
+.image img {
+  width: 480px;
+  border: 8px solid black;
+  transform: rotate(2deg);
+  box-shadow: 6px 6px 0 black;
+}
+
+.secound {
+  display: flex;           /* يخلي العناصر جنب بعض */
+  justify-content: space-between; /* مسافة بينهم */
+  align-items: center;     /* يخليهم في نفس الارتفاع */
+  padding: 50px;
+  background-color: #ffe975; /* نفس الخلفية الصفراء */
+}
+.description-box {
+  background-color: white;
+  border: 3px solid black;
+  padding: 20px 25px;
+  width: 420px;
+  box-shadow: 6px 6px 0 black; /* بيعمل ظل أسود بارز */
+ margin: 10px;
+  margin-top: 20px; /* مسافة بين العنوان والمربع */
+}
+
+
+.description-box p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: black;
+  margin: 0;
+}
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px; /* مسافة بين الزرين */
+}
+
+/* الشكل العام للأزرار */
+.btn {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 15px 30px;
+  border: 3px solid black;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* زرار Start Reading */
+.btn.start {
+  background-color: black;
+  color: white;
+  box-shadow: 4px 4px 0 #000;
+}
+
+/* زرار Watch */
+.btn.watch {
+  background-color: white;
+  color: black;
+  box-shadow: 4px 4px 0 #000;
+}
+
+/* تأثير عند المرور بالماوس */
+.btn:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 #000;
+}
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #111;
+}
+
+/* ===== Main Layout ===== */
+.main-container {
+  background-color: rgb(233, 231, 231);
+  border: #000 solid;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  
+}
+
+.left-section {
+  flex: 2.5;
+}
+
+.right-section {
+  flex: 1;
+}
+
+/* ===== Articles ===== */
+.ti {
+  font-weight: 900;
+  letter-spacing: 1px;
+  font-size: 32px; 
+}
+
+.fresh {
+   display: inline-block;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border-radius: 3px;
+  transform: rotate(4deg);
+  box-shadow: 4px 4px 0 #0a0a0a;
+  margin-left: 650px;
+  margin-top: 0%;
+  margin-bottom: 40px;
+
+
+}
+
+.article-card {
+  display: flex;
+  gap: 20px;
+  border: 4px solid #000;
+  padding: 20px;
+  margin-bottom: 25px;
+  background: #fff;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.article-card img {
+  width: 150px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.article-info {
+  flex: 1;
+}
+
+.labels {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+
+.tech {
+  background:#f5b700;
+  border: 1px solid #000;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.design {
+  background: mediumaquamarine;
+  border: 1px solid #000;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.CULTURE {
+  background: plum;
+  border: 1px solid #000;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.article-title {
+  color: #000;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.article-info p {
+  font-size: 14px;
+  color: #000;
+}
+
+.details {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #000;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* ===== Sidebar ===== */
+.trending-box, .categories-box {
+  border: 4px solid #000;
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.trending-box h3, .categories-box h3 {
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.trending-box ol {
+  list-style: none;
+}
+
+.trending-box li {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.trending-box small {
+  color: #555;
+}
+
+.num {
+  font-weight: 800;
+  margin-right: 6px;
+}
+
+.red { color: #e60000; }
+.blue { color: #0066ff; }
+.purple { color: #8000ff; }
+
+.TECH24, .TECH18, .TECH15, .TECH12, .TECH9 {
+  border: 2px solid #000;
+  padding: 8px 90px;
+  font-weight: 600;
+  width: fit-content;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.TECH24 { background: #fff89a; }
+.TECH18 { background: rgb(203, 203, 255); }
+.TECH15 { background: pink; }
+.TECH12 { background: rgb(203, 203, 255); }
+.TECH9  { background: rgb(240, 240, 240); }
+
+
+.LOAD
+{
+    font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 15px 30px;
+  border: 3px solid black;
+  cursor: pointer;
+  transition: all 0.2s ease;
+   background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  box-shadow: 4px 4px 0 #000;
+}
+.LOAD:hover {
+  transform: translate(-3px, -3px);
+ box-shadow: 4px 4px 0 #000;
+}
+
+
+
+
+
+
+/* base */
+* { box-sizing: border-box; }
+
+/* authors section */
+.authors {
+  background-color: rgb(245, 245, 82);
+  padding: 50px 20px 80px;
+  text-align: center;
+   border: #000 solid;
+}
+
+.authors h1 {
+  margin: 0 0 30px;
+  font-size: 40px;
+  font-weight: 1000;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+}
+.authors .bold {
+  color: gray;
+  font-weight: 700;
+}
+
+/* container of cards */
+.authors-container {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+/* card */
+.author-card {
+  width: 320px;
+  padding: 22px;
+  border: 4px solid #000;
+  box-shadow: 6px 6px 0 rgba(0,0,0,1);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff7cc; /* default yellowish card */
+  transition: transform .18s ease;
+}
+
+/* hover lift */
+.author-card:hover { transform: translateY(-6px); }
+
+/* color variations */
+.author-card.mint { background-color: #d9fff0; }
+.author-card.pink { background-color: #ffe4f1; }
+
+/* badge */
+.badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  color: #fff;
+  font-weight: 800;
+  padding: 6px 12px;
+  font-size: 12px;
+  transform: rotate(12deg);
+  box-shadow: 2px 2px 0 #000;
+}
+.badge.red    { background: #e53935; }    /* founder */
+.badge.blue   { background: #00bfff; }    /* lead */
+.badge.purple { background: #b000b8; }    /* viral */
+
+/* avatar */
+.author-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 4px solid #000;
+  margin-bottom: 12px;
+}
+
+/* name / title / desc */
+.name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: .6px;
+}
+.name.red   { color: #e53935; }  /* ALEX */
+.name.blue  { color: #0b66ff; }  /* Arnold */
+.name.black { color: #000; }     /* Mike */
+
+.title {
+  margin: 6px 0 12px;
+  color: #555;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.desc {
+  margin: 0 0 22px;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+  color: #111;
+  padding: 0 6px;
+}
+
+/* socials row */
+.socials {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  width: 100%;
+  padding-bottom: 6px;
+}
+
+/* social button style using images */
+.socials a img {
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  border: 2px solid #000;
+  box-shadow: 3px 3px 0 #000;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+/* hover lift */
+.socials a img:hover {
+  transform: translateY(-5px);
+  box-shadow: 5px 5px 0 #000;
+}
+
+/* background colors per platform */
+.socials a:nth-child(1) img {
+  background-color: #1da1f2; /* Twitter */
+}
+
+.socials a:nth-child(2) img {
+  background-color: #0a66c2; /* LinkedIn */
+}
+
+.socials a:nth-child(3) img {
+  background-color: #1877f2; /* Facebook */
+}
+
+/* responsive: stack on small screens */
+@media (max-width: 980px) {
+  .authors-container { 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 24px; 
+  }
+}
+
+.divider {
+  width: 120px;           /* طول الخط */
+  height: 7px;            /* سُمك الخط */
+  background-color: #000; /* اللون (أسود) */
+  border: none;           /* شيل الحدود الافتراضية */
+  margin: 20px auto 40px; /* المسافات فوق وتحت وتوسيط الخط */
+}
+
+
+
+
+
+.four {
+  padding: 50px 20px 80px;
+  text-align: center;
+   border: #000 solid;
+   background-color: rgb(233, 231, 231);
+}
+
+.four h1 {
+  margin: 0 0 30px;
+  font-size: 40px;
+  font-weight: 1000;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+}
+.four .bold {
+  color: gray;
+  font-weight: 700;
+}
+/* القسم كله جوه div خاص عشان ما يأثرش على الصفحة */
+.ux-section {
+  padding: 40px;
+  margin-top: 40px;
+}
+
+/* 🔸 القسمين الرئيسيين */
+.ux-section .main-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* 🔹 قسم الأيقونات */
+.ux-section .features {
+  width: 48%;
+}
+
+.ux-section .features h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 800;
+
+}
+
+.ux-section .feature-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+
+.ux-section .feature-item img {
+  width: 45px;
+  height: 45px;
+  border: #000 solid;
+}
+
+.ux-section .feature-item p {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* 🔹 زرار الانضمام */
+.ux-section .join-btn {
+  background-color: #000;
+  color: #fff;
+  font-weight: bold;
+  padding: 15px 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  box-shadow: 4px 4px 0 #000000;
+  transition: 0.3s;
+}
+
+.ux-section .join-btn:hover {
+  background-color: #333;
+}
+
+/* 🔹 قسم آراء الناس */
+.ux-section .testimonials {
+  width: 48%;
+  border: #000 solid;
+  padding: 20px;
+background-color: white;
+}
+
+.ux-section .testimonials h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.ux-section .testimonial {
+  border: 2px solid #000;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+}
+
+.ux-section .light-red {
+  background-color: #fce6e6;
+}
+
+.ux-section .light-blue {
+  background-color: #e8f3ff;
+}
+
+.ux-section .light-gray {
+  background-color: #f8f8f8;
+}
+
+.ux-section .testimonial p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.ux-section .author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.ux-section .author img {
+  width: 50px;
+  height: 50px;
+  border: #000 solid 2px;
+}
+
+.ux-section .author h4 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.ux-section .author p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+
+
+
+
+.footer {
+  background-color: #000;   
+  color: #ddd;              
+  display: flex;          
+  justify-content: space-around; 
+  padding: 20px;
+ 
+}
+
+.footer-box {
+  width: 40%;              
+}
+
+.footer h2, .footer h3 {
+  color: #fff;              
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+ #butt4{
+  background-color: gold;
+   border: 4px solid  rgb(0, 0, 0);
+  color: #000000;
+  padding: 20px 100px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+#butt4:hover {
+background:#f5b700;
+}
+#email{
+  background-color: transparent;
+   padding: 20px 100px;
+  border: 2px solid  #f5b700;
+
+}
+
+ 
+  .tech { 
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+   }
+    .tech:hover {
+  color: #f5b700;
+}
+   .DESIGN{
+    font-weight: bold;
+    color: white;
+    text-decoration: none;}
+    .DESIGN:hover {
+  color: #f5b700;
+}
+   .CULTYRE{font-weight: bold;
+    color: white;
+    text-decoration: none;}
+    .CULTYRE:hover {
+  color: #f5b700;
+}
+   .OPINION{font-weight: bold;
+    color: white;
+    text-decoration: none;}
+    .OPINION:hover {
+  color:#f5b700;
+}
+   .TUTORIALS{font-weight: bold;
+     color: white;
+    text-decoration: none;
+   }
+   .TUTORIALS:hover {
+  color: #f5b700;
+}

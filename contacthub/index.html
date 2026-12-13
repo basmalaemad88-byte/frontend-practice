@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="./Images/favicon (1).png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+
+   
+    <link rel="stylesheet" href="./CSS/style.css" />
+
+    <title>ContactHub - Smart Contact Manager</title>
+  </head>
+
+  <body class="body-bg">
+ 
+    <nav class="border-bottom-nav nav-bg">
+      <div class="container py-3">
+        <div class="row align-items-center">
+          <div class="col-12 col-md-6 d-flex align-items-center mb-3 mb-md-0">
+            <div>
+              <i
+                class="fa-solid fa-address-book font-18px box-shadow-nav color-white bg-violet p-12px-22px d-flex align-items-center justify-content-center rounded-13px me-3"
+              ></i>
+            </div>
+            <div class="line-height-zero">
+              <h1 class="font-24px font-weight-700">
+                Contact<span class="text-violet-600">Hub</span>
+              </h1>
+              <p class="font-12px text-gray-500 font-weight-500 mt-2">
+                Smart Contact Manager
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <div class="d-flex justify-content-md-end align-items-center">
+            
+              <button
+                class="py-2 border-none px-3 color-white rounded-3 bg-violet font-weight-500 nav-btn-hov"
+              >
+                <i class="fa-solid fa-plus font-12px"></i> Add Contact
+              </button>
+
+              <i
+                class="fa-solid fa-bell nav-icons-hov ms-2 text-gray-500 p-15px-25px"
+              ></i>
+              <i
+                class="fa-solid fa-gear nav-icons-hov ms-2 text-gray-500 p-15px-25px"
+              ></i>
+
+              <div class="image w-7">
+                <img
+                  src="./Images/avatar-4.jpg"
+                  alt="profile picture"
+                  class="w-100 rounded-4 ms-3"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+
+    <header class="mb-5 pt-3">
+      <div class="container">
+        <div class="container mt-4">
+          <div class="row g-3">
+            <div class="col-12 col-md-4">
+              <div
+                class="bg-white py-4 px-3 border-cards rounded-3 d-flex align-items-center box-shadow-cards"
+              >
+                <div class="me-3">
+                  <i
+                    class="fa-solid fa-users color-white linear-blue p-15px-25px d-flex justify-content-center align-items-center rounded-13px"
+                  ></i>
+                </div>
+                <div class="line-height-zero">
+                  <p class="text-gray-500 font-weight-500 pb-2">Total</p>
+                  <span class="text-black font-weight-bold font-24px">0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <div
+                class="bg-white py-4 px-3 border-cards rounded-3 d-flex align-items-center box-shadow-cards"
+              >
+                <div class="me-3">
+                  <i
+                    class="fa-solid fa-star color-white linear-orange p-15px-25px d-flex justify-content-center align-items-center rounded-13px"
+                  ></i>
+                </div>
+                <div class="line-height-zero">
+                  <p class="text-gray-500 font-weight-500 pb-2">Favorites</p>
+                  <span class="text-black font-weight-bold font-24px">0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <div
+                class="bg-white py-4 px-3 border-cards rounded-3 d-flex align-items-center box-shadow-cards"
+              >
+                <div class="me-3">
+                  <i
+                    class="fa-solid fa-heart-pulse color-white linear-pink p-15px-25px d-flex justify-content-center align-items-center rounded-13px"
+                  ></i>
+                </div>
+                <div class="line-height-zero">
+                  <p class="text-gray-500 font-weight-500 pb-2">Emergency</p>
+                  <span class="text-black font-weight-bold font-24px">0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="container mt-4">
+          <div class="row">
+          
+            <div class="col-12 col-md-6 col-lg-8">
+              <div class="left-section">
+                <div>
+                  <h2 class="font-weight-bold">All Contacts</h2>
+                  <p class="font-14px text-gray-500 font-weight-500">
+                    Manage and organize your contacts
+                  </p>
+
+                  <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input
+                      type="text"
+                      class="w-100"
+                      placeholder="Search by name, phone, or email..."
+                    />
+                  </div>
+                </div>
+
+              
+                <div class="mt-5">
+                  <div class="d-flex justify-content-center">
+                    <i
+                      class="fa-solid fa-address-book font-30px text-gray-300 bg-gray p-25px-40px d-flex justify-content-center align-items-center rounded-4"
+                    ></i>
+                  </div>
+                  <span
+                    class="d-flex justify-content-center text-gray-500 font-weight-600 font-16px mt-2"
+                  >
+                    No contacts found
+                  </span>
+                  <p
+                    class="d-flex justify-content-center font-14px text-gray-400 mt-1"
+                  >
+                    Click "Add Contact" to get started
+                  </p>
+                </div>
+              </div>
+            </div>
+
+           
+            <div class="col-12 col-md-6 col-lg-4 mt-4 mt-md-0">
+              <div class="right-section">
+                <div class="bg-white rounded-4 w-90">
+                  <div
+                    class="light-yellow d-flex align-items-center line-height-zero p-3 px-4"
+                  >
+                    <div class="me-3">
+                      <i
+                        class="fa-solid fa-star color-white linear-orange p-10px-20px d-flex justify-content-center align-items-center rounded-2 font-12px"
+                      ></i>
+                    </div>
+                    <div>
+                      <p class="font-18px font-weight-600">Favorites</p>
+                      <span class="font-12px text-gray-500">
+                        Quick access to starred contacts
+                      </span>
+                    </div>
+                  </div>
+
+                  <p
+                    class="d-flex justify-content-center align-items-center mt-5 pb-5 text-gray-400 font-14px"
+                  >
+                    No favorites yet
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+  
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./JS/main.js"></script>
+  </body>
+</html>
